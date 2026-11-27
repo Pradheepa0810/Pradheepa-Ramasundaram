@@ -624,7 +624,11 @@ function initCursorFollower() {
  */
 function initScrollLinkedMovement() {
   const elements = document.querySelectorAll('[data-scroll-shift]');
-  if (elements.length === 0 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (
+    elements.length === 0
+    || window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    || window.matchMedia('(max-width: 767px)').matches
+  ) return;
 
   let ticking = false;
   const update = () => {

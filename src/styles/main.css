@@ -2332,6 +2332,13 @@ input[type='range'].accent-cobalt {
 .shelf-overworld a { color: #e5ecc6; }
 .shelf-wizarding { background: #eee2cc; border-color: #85718f; box-shadow: -5px 10px 0 #b5a4b6; transform: rotate(1deg); }
 .shelf-wizarding .shelf-small-label, .shelf-wizarding .shelf-number, .shelf-wizarding a { color: #594360; }
+.shelf-kolam { background: #b92d05; border-color: #f5e8d4; box-shadow: 8px 10px 0 #7b1f0a; transform: rotate(-1deg); }
+.shelf-kolam::after { border-color: #e6a184; }
+.shelf-kolam .shelf-small-label, .shelf-kolam .shelf-number { color: #f5e8d4; }
+.shelf-kolam h2 { color: #fffaf0; }
+.shelf-kolam p { color: #f5e8d4; }
+.shelf-kolam a { color: #fffaf0; }
+.shelf-kolam .shelf-project-art { background: #603328; border: 1px solid #e6a184; }
 .little-things-outro { margin: 5rem 0 0; font: italic 1.3rem 'Fraunces', Georgia, serif; text-align: center; }
 .little-things-footer { padding: 2rem 1.5rem; background: var(--color-espresso); color: var(--color-cream); text-align: center; font-size: 0.85rem; }
 .little-things-footer a { color: #f6d779; }
