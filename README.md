@@ -59,12 +59,6 @@ The site also includes an art portfolio and workshop offering through [The Kala 
    └── styles.css              # Compiled production stylesheet
 ```
 
-Ambient reading sounds are stored in `public/audio/` as `.mp3` files: fireplace, rain, clock tick, cat purr, and page turns.
----
+## Author
 
-## 📸 Customizing Photos & Text
-
-**Replace Placeholders**:
-   Search for `<!-- TODO: replace with your own photo -->` in `index.html`. Swap out the placeholder paths in `src=""` with your own `.jpg`, `.png`, or `.webp` photos located in `public/images/`.
-
-The browser favicon is an SVG; PNG variants are provided for browsers and Apple home-screen shortcuts.
+Pradheepa Ramasundaram [LinkedIn](https://www.linkedin.com/in/pradheepa-ramasundaram/)
